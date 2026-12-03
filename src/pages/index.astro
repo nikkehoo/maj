@@ -1,0 +1,524 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1e8" />
+    <meta
+      name="description"
+      content="Maj Holmberg — henkilökohtainen taitoluistelun valmennus luistimelle siirtymisestä huippusuorituksiin."
+    />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <title>Maj Holmberg | Taitoluistelun valmentaja</title>
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Päävalikko">
+        <a class="brand" href="#etusivu" aria-label="Maj Holmberg etusivulle">
+          <span class="brand-mark" aria-hidden="true">MH</span>
+          <span>Maj Holmberg</span>
+        </a>
+
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="sr-only">Avaa valikko</span>
+          <span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="menu">
+          <a href="#palvelut">Valmennus</a>
+          <a href="#minusta">Minusta</a>
+          <a href="#prosessit">Miten toimii</a>
+          <a class="nav-cta" href="#yhteys">Kysy valmennuksesta</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="etusivu">
+        <div class="hero-grid container">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Taitoluistelun valmennus</p>
+            <h1>Tarkka tekniikka.<br /><em>Vahva tyyli.</em></h1>
+            <p class="hero-lead">
+              Henkilökohtaista ohjausta luistelijan tavoitteisiin — tekniikasta
+              tekemisen varmuuteen.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#yhteys">Aloita keskustelu <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#palvelut">Tutustu valmennukseen <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-label="Taitoluistelija abstraktissa jääkuviossa">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="ice-mark">M<span>H</span></div>
+            <svg class="skater" viewBox="0 0 420 520" role="img" aria-label="Stylisoitu taitoluistelija">
+              <path class="blade" d="M75 478c96 19 192 18 286-14" />
+              <path class="blade-inner" d="M92 487c91 14 182 11 252-12" />
+              <circle class="head" cx="206" cy="112" r="44" />
+              <path class="hair" d="M164 102c8-43 44-65 82-42 18 11 28 31 24 50-13-21-35-32-60-31-21 1-36 9-46 23Z" />
+              <path class="body" d="M177 153c18-16 55-19 73 3l34 133-67 36-48-132Z" />
+              <path class="sleeve" d="M179 170c-18 16-40 43-64 81l29 16 75-93Z" />
+              <path class="sleeve" d="M244 169c29 17 51 38 69 66l-28 18-78-56Z" />
+              <path class="leg" d="M220 318c-5 48-7 88-6 119l-22 48 49 5 26-56-3-112Z" />
+              <path class="leg" d="M259 321c23 39 43 76 61 111l48 12-21 36-67-27-73-106Z" />
+              <path class="shoe" d="M191 482l58 3-7 20-76 1c-16-1-15-18 25-24Z" />
+              <path class="shoe" d="M347 442l31 15-18 23-74-17c-15-4-8-20 61-21Z" />
+              <path class="line" d="M208 174c-1 42 5 97 15 139" />
+            </svg>
+          </div>
+        </div>
+        <div class="hero-index" aria-hidden="true">01</div>
+      </section>
+
+      <section class="intro section">
+        <div class="container intro-grid">
+          <p class="section-kicker">Valmennuksen ydin</p>
+          <div>
+            <h2>Luistelu on yksityiskohtien koko.</h2>
+            <p>
+              Jokainen liike alkaa ymmärryksestä. Valmennuksessa tarkastellaan
+              tekniikkaa rauhallisesti, rakennetaan vahva perusta ja löydetään
+              luistelijan oma tapa loistaa jäällä.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="palvelut">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Valmennuspalvelut</p>
+              <h2>Ohjausta oikeaan suuntaan.</h2>
+            </div>
+            <p>Valinnat kasvavat luistelijan tasosta, tavoitteista ja harjoitusrytmin tarpeista.</p>
+          </div>
+
+          <div class="service-list">
+            <article class="service-card">
+              <span class="service-number">01</span>
+              <div>
+                <h3>Tekniikkavalmennus</h3>
+                <p>Askeleiden, asennon, reunan ja työntöjen tarkastelua sekä käytännön harjoitteita.</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card featured">
+              <span class="service-number">02</span>
+              <div>
+                <h3>Henkilökohtainen harjoittelu</h3>
+                <p>Luistelijan tavoitteisiin räätälöity suunnitelma ja yksilöllinen ohjaus jäällä.</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">03</span>
+              <div>
+                <h3>Suorituksen kehittäminen</h3>
+                <p>Kokonaisuuden rakentamista: rytmi, esitystaito, varmuus ja kilpailutilanteet.</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="minusta">
+        <div class="container about-grid">
+          <div class="about-visual" aria-label="Maj Holmberg">
+            <div class="portrait-frame">
+              <div class="portrait-monogram">MH</div>
+              <span class="portrait-caption">Maj Holmberg</span>
+            </div>
+          </div>
+          <div class="about-copy">
+            <p class="section-kicker">Taitoluistelun valmentaja</p>
+            <h2>Rauhallinen ohjaus, joka vie eteenpäin.</h2>
+            <p>
+              Valmennus rakentuu luottamukselle, selkeälle palautteelle ja
+              jatkuvalle kehitykselle. Tavoitteena ei ole vain oppia uusi asia,
+              vaan ymmärtää miksi se toimii.
+            </p>
+            <dl class="principles">
+              <div><dt>01</dt><dd>Yksilöllinen lähestymistapa</dd></div>
+              <div><dt>02</dt><dd>Selkeä ja rakentava palaute</dd></div>
+              <div><dt>03</dt><dd>Pitkän aikavälin kehitys</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section" id="prosessit">
+        <div class="container">
+          <p class="section-kicker">Miten valmennus toimii</p>
+          <h2>Yksinkertainen tie tavoitteeseen.</h2>
+          <div class="steps">
+            <article>
+              <span>1</span>
+              <h3>Kartoitus</h3>
+              <p>Keskustellaan lähtötasosta, tavoitteista ja harjoittelun toiveista.</p>
+            </article>
+            <article>
+              <span>2</span>
+              <h3>Suunnitelma</h3>
+              <p>Muodostetaan selkeä ja realistinen polku seuraaviin kehitysaskeliin.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <h3>Harjoittelu</h3>
+              <p>Tehdään työtä jäällä, mitataan edistyminen ja päivitetään suuntaa.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="yhteys">
+        <div class="container contact-grid">
+          <div>
+            <p class="section-kicker">Ota yhteyttä</p>
+            <h2>Valmis seuraavaan<br />askeleeseen?</h2>
+          </div>
+          <div class="contact-copy">
+            <p>
+              Kerro luistelijan tasosta, tavoitteista ja toivotusta aikataulusta.
+              Sovitaan yhdessä sopiva tapa aloittaa.
+            </p>
+            <a class="button button-light" href="mailto:?subject=Valmennustiedustelu">
+              Lähetä tiedustelu <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <a class="brand footer-brand" href="#etusivu">
+          <span class="brand-mark" aria-hidden="true">MH</span>
+          <span>Maj Holmberg</span>
+        </a>
+        <p>Henkilökohtainen taitoluistelun valmennus</p>
+        <p>© {new Date().getFullYear()} Maj Holmberg</p>
+      </div>
+    </footer>
+
+    <script>
+      const button = document.querySelector('.menu-button');
+      const menu = document.querySelector('.nav-links');
+
+      button?.addEventListener('click', () => {
+        const open = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', String(!open));
+        menu?.classList.toggle('is-open', !open);
+      });
+
+      menu?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          button?.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        });
+      });
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --ink: #112c38;
+    --ink-soft: #274451;
+    --paper: #f4f1e8;
+    --white: #fffdf7;
+    --ice: #bddae2;
+    --accent: #d95543;
+    --line: rgba(17, 44, 56, 0.16);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, p { margin-top: 0; }
+  h1, h2, h3 { text-wrap: balance; }
+  .container { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+  .section { padding: 112px 0; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+
+  .nav-wrap { position: absolute; z-index: 20; width: 100%; }
+  .nav {
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(17, 44, 56, 0.12);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -0.02em; }
+  .brand-mark {
+    width: 42px; height: 42px; display: grid; place-items: center;
+    border: 1.5px solid var(--ink); border-radius: 50%;
+    font-family: Georgia, serif; font-size: 13px; letter-spacing: -0.08em;
+  }
+  .nav-links { display: flex; align-items: center; gap: 34px; font-size: 14px; font-weight: 700; }
+  .nav-links a { transition: color 180ms ease; }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-cta { border-bottom: 1px solid var(--ink); padding: 8px 0; }
+  .menu-button { display: none; }
+
+  .hero { min-height: 760px; position: relative; overflow: hidden; }
+  .hero-grid {
+    min-height: 760px;
+    display: grid;
+    grid-template-columns: 54% 46%;
+    align-items: center;
+  }
+  .hero-copy { position: relative; z-index: 2; padding-top: 68px; }
+  .eyebrow, .section-kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .eyebrow span { display: block; width: 34px; height: 1px; background: var(--accent); }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(58px, 7vw, 102px);
+    line-height: 0.88;
+    letter-spacing: -0.065em;
+    font-weight: 500;
+    margin: 0 0 30px;
+  }
+  h1 em { color: var(--accent); font-weight: 500; }
+  .hero-lead { max-width: 520px; font-size: clamp(18px, 2vw, 22px); line-height: 1.55; color: var(--ink-soft); }
+  .hero-actions { display: flex; align-items: center; gap: 34px; margin-top: 38px; }
+  .button {
+    min-height: 56px; display: inline-flex; align-items: center; justify-content: space-between;
+    gap: 34px; padding: 0 20px; border: 1px solid transparent;
+    font-size: 14px; font-weight: 800; transition: 180ms ease;
+  }
+  .button-primary { background: var(--ink); color: var(--white); }
+  .button-primary:hover { background: var(--accent); transform: translateY(-2px); }
+  .text-link { border-bottom: 1px solid var(--line); padding: 12px 0; font-size: 14px; font-weight: 800; }
+  .text-link span { margin-left: 8px; }
+
+  .hero-art {
+    height: 610px;
+    position: relative;
+    align-self: end;
+    margin-bottom: 38px;
+  }
+  .hero-art::before {
+    content: "";
+    position: absolute;
+    width: 520px; height: 520px;
+    right: -90px; bottom: 10px;
+    border-radius: 50%;
+    background: var(--ice);
+  }
+  .orbit { position: absolute; border: 1px solid rgba(17,44,56,.28); border-radius: 50%; z-index: 1; }
+  .orbit-one { width: 430px; height: 430px; right: -45px; bottom: 58px; }
+  .orbit-two { width: 330px; height: 330px; right: 5px; bottom: 108px; }
+  .ice-mark {
+    position: absolute; z-index: 1; right: 55px; bottom: 45px;
+    font-family: Georgia, serif; font-size: 150px; line-height: 1;
+    color: rgba(255,255,255,.34); letter-spacing: -0.12em;
+  }
+  .ice-mark span { color: rgba(17,44,56,.15); }
+  .skater {
+    position: absolute; z-index: 3; width: 410px; height: 510px;
+    right: 5px; bottom: 0; overflow: visible;
+  }
+  .skater path, .skater circle { vector-effect: non-scaling-stroke; }
+  .blade { fill: none; stroke: var(--ink); stroke-width: 3; }
+  .blade-inner { fill: none; stroke: var(--accent); stroke-width: 1; }
+  .head { fill: #d4a78f; stroke: var(--ink); stroke-width: 3; }
+  .hair { fill: var(--ink); }
+  .body { fill: var(--white); stroke: var(--ink); stroke-width: 3; }
+  .sleeve { fill: var(--accent); stroke: var(--ink); stroke-width: 3; }
+  .leg { fill: #d2a78e; stroke: var(--ink); stroke-width: 3; }
+  .shoe { fill: var(--ink); stroke: var(--ink); stroke-width: 3; }
+  .line { fill: none; stroke: rgba(17,44,56,.18); stroke-width: 2; }
+  .hero-index {
+    position: absolute; right: 22px; bottom: 18px;
+    color: rgba(17,44,56,.12); font: 500 72px Georgia, serif;
+  }
+
+  .intro { background: var(--ink); color: var(--white); }
+  .intro-grid { display: grid; grid-template-columns: 32% 68%; }
+  .intro .section-kicker { color: var(--ice); }
+  .intro h2 {
+    max-width: 760px; margin-bottom: 28px;
+    font: 500 clamp(46px, 6vw, 74px)/1 Georgia, serif; letter-spacing: -0.04em;
+  }
+  .intro-grid div > p { max-width: 650px; color: rgba(255,255,255,.72); font-size: 19px; line-height: 1.7; }
+
+  .section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 54px; }
+  .section-heading h2, .process h2 {
+    margin: 12px 0 0; font: 500 clamp(44px, 5vw, 68px)/1 Georgia, serif; letter-spacing: -0.045em;
+  }
+  .section-heading > p { max-width: 360px; color: var(--ink-soft); line-height: 1.65; margin-bottom: 4px; }
+  .service-list { border-top: 1px solid var(--line); }
+  .service-card {
+    min-height: 170px; display: grid; grid-template-columns: 100px 1fr 50px;
+    align-items: center; border-bottom: 1px solid var(--line);
+  }
+  .service-card.featured { margin-inline: -24px; padding-inline: 24px; background: var(--white); }
+  .service-number { align-self: start; padding-top: 38px; color: var(--accent); font-size: 12px; font-weight: 800; }
+  .service-card h3 { margin-bottom: 10px; font: 500 32px Georgia, serif; letter-spacing: -0.03em; }
+  .service-card p { max-width: 620px; margin: 0; color: var(--ink-soft); line-height: 1.6; }
+  .card-arrow { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; }
+
+  .about { background: var(--white); }
+  .about-grid { display: grid; grid-template-columns: 46% 54%; align-items: center; }
+  .portrait-frame {
+    height: 590px; width: calc(100% - 56px); position: relative;
+    display: grid; place-items: center; overflow: hidden;
+    background: var(--ice);
+  }
+  .portrait-frame::before {
+    content: ""; position: absolute; width: 410px; height: 410px; border: 1px solid rgba(17,44,56,.25); border-radius: 50%;
+  }
+  .portrait-frame::after {
+    content: ""; position: absolute; width: 260px; height: 390px; bottom: -80px;
+    border: 3px solid var(--ink); border-bottom: 0; border-radius: 140px 140px 0 0;
+  }
+  .portrait-monogram { position: relative; z-index: 2; font: italic 140px Georgia, serif; color: rgba(17,44,56,.12); }
+  .portrait-caption {
+    position: absolute; z-index: 3; left: 28px; bottom: 24px;
+    padding: 10px 14px; background: var(--ink); color: var(--white);
+    font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em;
+  }
+  .about-copy { padding-left: 54px; }
+  .about-copy h2 { margin: 14px 0 28px; font: 500 clamp(44px, 5vw, 66px)/1 Georgia, serif; letter-spacing: -0.045em; }
+  .about-copy > p { max-width: 590px; color: var(--ink-soft); font-size: 18px; line-height: 1.75; }
+  .principles { margin: 38px 0 0; border-top: 1px solid var(--line); }
+  .principles div { display: grid; grid-template-columns: 70px 1fr; padding: 17px 0; border-bottom: 1px solid var(--line); }
+  .principles dt { color: var(--accent); font-size: 12px; font-weight: 800; }
+  .principles dd { margin: 0; font-weight: 800; }
+
+  .process { background: var(--paper); }
+  .process h2 { max-width: 700px; margin-bottom: 58px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+  .steps article { padding: 32px 44px 10px 0; border-right: 1px solid var(--line); }
+  .steps article + article { padding-left: 44px; }
+  .steps article:last-child { border-right: 0; }
+  .steps article span {
+    width: 46px; height: 46px; display: grid; place-items: center;
+    border: 1px solid var(--ink); border-radius: 50%; margin-bottom: 30px;
+    font: 500 16px Georgia, serif;
+  }
+  .steps h3 { font: 500 28px Georgia, serif; margin-bottom: 12px; }
+  .steps p { color: var(--ink-soft); line-height: 1.65; }
+
+  .contact { background: var(--accent); color: var(--white); padding: 88px 0; }
+  .contact-grid { display: grid; grid-template-columns: 58% 42%; align-items: end; }
+  .contact .section-kicker { color: rgba(255,255,255,.75); }
+  .contact h2 { margin: 12px 0 0; font: 500 clamp(50px, 6vw, 82px)/.95 Georgia, serif; letter-spacing: -0.055em; }
+  .contact-copy { max-width: 430px; }
+  .contact-copy p { font-size: 18px; line-height: 1.65; margin-bottom: 28px; }
+  .button-light { background: var(--white); color: var(--ink); }
+  .button-light:hover { background: var(--ink); color: var(--white); }
+
+  footer { background: var(--ink); color: var(--white); }
+  .footer-grid { min-height: 130px; display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; }
+  .footer-grid p { margin: 0; color: rgba(255,255,255,.62); font-size: 13px; }
+  .footer-grid p:nth-child(2) { text-align: center; }
+  .footer-grid p:last-child { text-align: right; }
+  .footer-brand .brand-mark { border-color: var(--white); }
+
+  @media (max-width: 900px) {
+    .container { width: min(100% - 32px, 680px); }
+    .section { padding: 80px 0; }
+    .nav { height: 76px; }
+    .menu-button {
+      width: 44px; height: 44px; display: grid; place-content: center; gap: 7px;
+      border: 1px solid var(--line); background: transparent; border-radius: 50%;
+    }
+    .menu-button span:not(.sr-only) { width: 18px; height: 1.5px; background: var(--ink); }
+    .nav-links {
+      display: none; position: absolute; left: 16px; right: 16px; top: 68px;
+      padding: 24px; flex-direction: column; align-items: stretch; gap: 0;
+      background: var(--white); box-shadow: 0 20px 50px rgba(17,44,56,.12);
+    }
+    .nav-links.is-open { display: flex; }
+    .nav-links a { padding: 14px 4px; border-bottom: 1px solid var(--line); }
+    .nav-cta { border-bottom: 0 !important; }
+    .hero, .hero-grid { min-height: 780px; }
+    .hero-grid { grid-template-columns: 58% 42%; }
+    .hero-copy { padding-top: 30px; }
+    h1 { font-size: clamp(52px, 10vw, 76px); }
+    .hero-art { height: 500px; margin-right: -90px; }
+    .hero-art::before { width: 430px; height: 430px; right: -130px; }
+    .skater { width: 330px; height: 440px; right: -20px; }
+    .orbit-one { width: 340px; height: 340px; right: -95px; }
+    .orbit-two { width: 260px; height: 260px; right: -55px; }
+    .intro-grid { grid-template-columns: 1fr; gap: 24px; }
+    .intro h2 { font-size: 52px; }
+    .section-heading { align-items: start; }
+    .about-grid { grid-template-columns: 42% 58%; }
+    .portrait-frame { width: 100%; height: 520px; }
+    .about-copy { padding-left: 36px; }
+  }
+
+  @media (max-width: 680px) {
+    .container { width: calc(100% - 40px); }
+    .section { padding: 68px 0; }
+    .brand > span:last-child { display: none; }
+    .hero, .hero-grid { min-height: 790px; }
+    .hero-grid { display: block; position: relative; }
+    .hero-copy { position: relative; z-index: 5; padding-top: 140px; }
+    .eyebrow { margin-bottom: 20px; }
+    h1 { font-size: clamp(50px, 16vw, 72px); margin-bottom: 22px; }
+    .hero-lead { max-width: 330px; font-size: 17px; }
+    .hero-actions { align-items: flex-start; flex-direction: column; gap: 12px; margin-top: 24px; }
+    .button { min-height: 52px; width: 100%; }
+    .text-link { display: none; }
+    .hero-art {
+      position: absolute; width: 330px; height: 390px;
+      right: -60px; bottom: 0; margin: 0; opacity: .78;
+    }
+    .hero-art::before { width: 330px; height: 330px; right: -100px; bottom: 0; }
+    .skater { width: 250px; height: 350px; right: 0; }
+    .orbit-one { width: 280px; height: 280px; right: -75px; bottom: 30px; }
+    .orbit-two { width: 210px; height: 210px; right: -40px; bottom: 65px; }
+    .ice-mark { display: none; }
+    .hero-index { display: none; }
+    .intro h2 { font-size: 42px; }
+    .intro-grid div > p { font-size: 17px; }
+    .section-heading { display: block; }
+    .section-heading h2, .process h2 { font-size: 44px; }
+    .section-heading > p { margin-top: 18px; }
+    .service-card { grid-template-columns: 48px 1fr 38px; min-height: 190px; }
+    .service-card.featured { margin-inline: -12px; padding-inline: 12px; }
+    .service-card h3 { font-size: 25px; }
+    .service-card p { font-size: 14px; }
+    .card-arrow { width: 38px; height: 38px; }
+    .about-grid { display: flex; flex-direction: column-reverse; }
+    .about-copy { padding: 0 0 48px; }
+    .about-copy h2 { font-size: 44px; }
+    .portrait-frame { height: 430px; }
+    .steps { grid-template-columns: 1fr; }
+    .steps article, .steps article + article { padding: 28px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+    .steps article:last-child { border-bottom: 0; }
+    .steps article span { margin-bottom: 18px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+    .contact h2 { font-size: 52px; }
+    .footer-grid { min-height: 150px; grid-template-columns: 1fr auto; }
+    .footer-grid p:nth-child(2) { display: none; }
+    .footer-grid p:last-child { text-align: right; }
+  }
+</style>
