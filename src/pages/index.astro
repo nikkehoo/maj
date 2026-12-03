@@ -7,7 +7,7 @@ const base = import.meta.env.BASE_URL;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f4f1e8" />
+    <meta name="theme-color" content="#ffffff" />
     <meta
       name="description"
       content="Maj Holmberg — henkilökohtainen taitoluistelun ja joukkuevalmennuksen osaamista."
@@ -54,8 +54,6 @@ const base = import.meta.env.BASE_URL;
           </div>
 
           <div class="hero-art" aria-label="Maj Holmberg taitoluistelun parissa">
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
             <img class="skater" src={`${base}/assets/maj-holmberg.jpeg`} alt="Maj Holmberg" />
           </div>
         </div>
@@ -218,13 +216,14 @@ const base = import.meta.env.BASE_URL;
 
 <style is:global>
   :root {
-    --ink: #112c38;
-    --ink-soft: #274451;
-    --paper: #f4f1e8;
-    --white: #fffdf7;
-    --ice: #bddae2;
-    --accent: #d95543;
-    --line: rgba(17, 44, 56, 0.16);
+    --ink: #2e4341;
+    --ink-soft: #2e4341;
+    --paper: #ffffff;
+    --white: #ffffff;
+    --ice: #9ae4f5;
+    --accent: #70bcdb;
+    --pale-blue: #a9c1d5;
+    --line: rgba(46, 67, 65, 0.16);
   }
 
   * { box-sizing: border-box; }
@@ -252,7 +251,7 @@ const base = import.meta.env.BASE_URL;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid rgba(17, 44, 56, 0.12);
+    border-bottom: 1px solid rgba(46, 67, 65, 0.12);
   }
   .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -0.02em; }
   .brand-mark {
@@ -309,17 +308,7 @@ const base = import.meta.env.BASE_URL;
     align-self: end;
     margin-bottom: 38px;
   }
-  .hero-art::before {
-    content: "";
-    position: absolute;
-    width: 520px; height: 520px;
-    right: -90px; bottom: 10px;
-    border-radius: 50%;
-    background: var(--ice);
-  }
-  .orbit { position: absolute; border: 1px solid rgba(17,44,56,.28); border-radius: 50%; z-index: 1; }
-  .orbit-one { width: 430px; height: 430px; right: -45px; bottom: 58px; }
-  .orbit-two { width: 330px; height: 330px; right: 5px; bottom: 108px; }
+  .orbit { display: none; }
   .ice-mark {
     position: absolute; z-index: 1; right: 55px; bottom: 45px;
     font-family: Georgia, serif; font-size: 150px; line-height: 1;
@@ -329,8 +318,9 @@ const base = import.meta.env.BASE_URL;
   .skater {
     position: absolute; z-index: 3; width: 360px; height: 520px;
     right: 20px; bottom: 0; object-fit: cover;
-    object-position: center 26%; border-radius: 180px 180px 16px 16px;
-    box-shadow: 18px 22px 0 rgba(255,255,255,.18);
+    object-position: center 26%; border-radius: 4px;
+    background: #ffffff;
+    box-shadow: none;
   }
   .hero-index {
     position: absolute; right: 22px; bottom: 18px;
@@ -356,7 +346,7 @@ const base = import.meta.env.BASE_URL;
     min-height: 170px; display: grid; grid-template-columns: 100px 1fr 50px;
     align-items: center; border-bottom: 1px solid var(--line);
   }
-  .service-card.featured { margin-inline: -24px; padding-inline: 24px; background: var(--white); }
+  .service-card.featured { margin-inline: -24px; padding-inline: 24px; background: var(--pale-blue); }
   .service-number { align-self: start; padding-top: 38px; color: var(--accent); font-size: 12px; font-weight: 800; }
   .service-card h3 { margin-bottom: 10px; font: 500 32px Georgia, serif; letter-spacing: -0.03em; }
   .service-card p { max-width: 620px; margin: 0; color: var(--ink-soft); line-height: 1.6; }
@@ -367,18 +357,17 @@ const base = import.meta.env.BASE_URL;
   .portrait-frame {
     height: 590px; width: calc(100% - 56px); position: relative;
     display: grid; place-items: center; overflow: hidden;
-    background: var(--ice);
+    background: #ffffff;
   }
   .portrait-frame > img {
     width: 100%; height: 100%; object-fit: cover;
     object-position: center 20%;
   }
   .portrait-frame::before {
-    content: ""; position: absolute; width: 410px; height: 410px; border: 1px solid rgba(17,44,56,.25); border-radius: 50%;
+    content: none;
   }
   .portrait-frame::after {
-    content: ""; position: absolute; width: 260px; height: 390px; bottom: -80px;
-    border: 3px solid var(--ink); border-bottom: 0; border-radius: 140px 140px 0 0;
+    content: none;
   }
   .portrait-monogram { position: relative; z-index: 2; font: italic 140px Georgia, serif; color: rgba(17,44,56,.12); }
   .portrait-caption {
@@ -408,7 +397,7 @@ const base = import.meta.env.BASE_URL;
   .steps h3 { font: 500 28px Georgia, serif; margin-bottom: 12px; }
   .steps p { color: var(--ink-soft); line-height: 1.65; }
 
-  .contact { background: var(--accent); color: var(--white); padding: 88px 0; }
+  .contact { background: var(--ice); color: var(--ink); padding: 88px 0; }
   .contact-grid { display: grid; grid-template-columns: 58% 42%; align-items: end; }
   .contact .section-kicker { color: rgba(255,255,255,.75); }
   .contact h2 { margin: 12px 0 0; font: 500 clamp(50px, 6vw, 82px)/.95 Georgia, serif; letter-spacing: -0.055em; }
@@ -446,10 +435,7 @@ const base = import.meta.env.BASE_URL;
     .hero-copy { padding-top: 30px; }
     h1 { font-size: clamp(52px, 10vw, 76px); }
     .hero-art { height: 500px; margin-right: -90px; }
-    .hero-art::before { width: 430px; height: 430px; right: -130px; }
     .skater { width: 330px; height: 440px; right: -20px; }
-    .orbit-one { width: 340px; height: 340px; right: -95px; }
-    .orbit-two { width: 260px; height: 260px; right: -55px; }
     .intro-grid { grid-template-columns: 1fr; gap: 24px; }
     .intro h2 { font-size: 52px; }
     .section-heading { align-items: start; }
@@ -475,10 +461,7 @@ const base = import.meta.env.BASE_URL;
       position: absolute; width: 330px; height: 390px;
       right: -60px; bottom: 0; margin: 0; opacity: .78;
     }
-    .hero-art::before { width: 330px; height: 330px; right: -100px; bottom: 0; }
     .skater { width: 250px; height: 350px; right: 0; }
-    .orbit-one { width: 280px; height: 280px; right: -75px; bottom: 30px; }
-    .orbit-two { width: 210px; height: 210px; right: -40px; bottom: 65px; }
     .ice-mark { display: none; }
     .hero-index { display: none; }
     .intro h2 { font-size: 42px; }
