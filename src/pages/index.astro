@@ -204,7 +204,7 @@ const base = import.meta.env.BASE_URL;
     <footer>
       <div class="container">
         <p class="footer-line">
-          Majtechnique - Maria Holmberg - +358400657989 - ntlmaj@gmail.com - Y-tunnus: 3387307-8
+          Majtechnique - Maj Holmberg - +358400657989 - ntlmaj@gmail.com - Y-tunnus: 3387307-8
         </p>
       </div>
     </footer>
@@ -231,14 +231,14 @@ const base = import.meta.env.BASE_URL;
 
 <style is:global>
   :root {
-    --ink: #144f7e;
-    --ink-soft: #144f7e;
+    --ink: #697d97;
+    --ink-soft: #697d97;
     --paper: #ffffff;
     --white: #ffffff;
-    --ice: #ec9eba;
-    --accent: #e4396e;
+    --ice: #70bcdb;
+    --accent: #70bcdb;
     --pale-blue: #dbd1c8;
-    --line: rgba(20, 79, 126, 0.16);
+    --line: rgba(105, 125, 151, 0.16);
   }
 
   * { box-sizing: border-box; }
@@ -266,7 +266,7 @@ const base = import.meta.env.BASE_URL;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid rgba(20, 79, 126, 0.12);
+    border-bottom: 1px solid rgba(105, 125, 151, 0.12);
   }
   .brand { display: flex; align-items: center; }
   .brand-logo { display: block; width: 114px; height: auto; }
@@ -325,7 +325,7 @@ const base = import.meta.env.BASE_URL;
     font-family: Georgia, serif; font-size: 150px; line-height: 1;
     color: rgba(255,255,255,.34); letter-spacing: -0.12em;
   }
-  .ice-mark span { color: rgba(20,79,126,.15); }
+  .ice-mark span { color: rgba(105,125,151,.15); }
   .skater {
     position: absolute; z-index: 3; width: 360px; height: 520px;
     right: 20px; bottom: 0; object-fit: cover;
@@ -335,10 +335,10 @@ const base = import.meta.env.BASE_URL;
   }
   .hero-index {
     position: absolute; right: 22px; bottom: 18px;
-    color: rgba(20,79,126,.12); font: 500 72px Georgia, serif;
+    color: rgba(105,125,151,.12); font: 500 72px Georgia, serif;
   }
 
-  .intro { background: #dbd1c8; color: var(--ink); }
+  .intro { background: var(--pale-blue); color: var(--ink); }
   .intro-grid { display: grid; grid-template-columns: 32% 68%; }
   .intro .section-kicker { color: var(--accent); }
   .intro h2 {
@@ -380,7 +380,7 @@ const base = import.meta.env.BASE_URL;
   .portrait-frame::after {
     content: none;
   }
-  .portrait-monogram { position: relative; z-index: 2; font: italic 140px Georgia, serif; color: rgba(20,79,126,.12); }
+  .portrait-monogram { position: relative; z-index: 2; font: italic 140px Georgia, serif; color: rgba(105,125,151,.12); }
   .portrait-caption {
     position: absolute; z-index: 3; left: 28px; bottom: 24px;
     padding: 10px 14px; background: var(--ink); color: var(--white);
@@ -389,7 +389,7 @@ const base = import.meta.env.BASE_URL;
   .instagram-card {
     position: absolute; z-index: 4; right: 20px; top: 20px;
     width: 118px; padding: 7px; background: var(--white);
-    box-shadow: 0 12px 30px rgba(20,79,126,.16);
+    box-shadow: 0 12px 30px rgba(105,125,151,.16);
   }
   .instagram-card img {
     width: 104px; height: 104px; display: block; object-fit: cover;
@@ -422,7 +422,7 @@ const base = import.meta.env.BASE_URL;
 
   .contact { background: var(--ice); color: var(--ink); padding: 88px 0; }
   .contact-grid { display: grid; grid-template-columns: 58% 42%; align-items: end; }
-  .contact .section-kicker { color: rgba(20,79,126,.75); }
+  .contact .section-kicker { color: rgba(105,125,151,.75); }
   .contact h2 { margin: 12px 0 0; font: 500 clamp(50px, 6vw, 82px)/.95 Georgia, serif; letter-spacing: -0.055em; }
   .contact-copy { max-width: 430px; }
   .contact-copy p { font-size: 18px; line-height: 1.65; margin-bottom: 28px; }
@@ -463,7 +463,7 @@ const base = import.meta.env.BASE_URL;
     .nav-links {
       display: none; position: absolute; left: 16px; right: 16px; top: 68px;
       padding: 24px; flex-direction: column; align-items: stretch; gap: 0;
-      background: var(--white); box-shadow: 0 20px 50px rgba(20,79,126,.12);
+      background: var(--white); box-shadow: 0 20px 50px rgba(105,125,151,.12);
     }
     .nav-links.is-open { display: flex; }
     .nav-links a { padding: 14px 4px; border-bottom: 1px solid var(--line); }
