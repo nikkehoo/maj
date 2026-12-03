@@ -72,7 +72,7 @@ const base = import.meta.env.BASE_URL;
       <section class="intro section">
         <div class="container intro-grid">
           <p class="section-kicker">Valmennuksen ydin</p>
-          <div>
+          <div class="intro-copy">
             <h2>Tekniikkaa, luottamusta ja iloa liikkumiseen.</h2>
             <p>
               Maj Holmberg on yksinluistelun päävalmentaja ja ammatillinen valmentaja,
@@ -80,6 +80,24 @@ const base = import.meta.env.BASE_URL;
               kokonaisuudeksi. Valmennus perustuu taitoon, kannustavaan ohjaukseen
               ja pitkän aikavälin kehitykseen.
             </p>
+          </div>
+          <div class="intro-photos" aria-label="Kuvia Majn valmennustyöstä">
+            <figure class="intro-polaroid intro-polaroid-first">
+              <img
+                src={`${base}/assets/photos/majholmberg_valmentaa_liigatuomareita.webp`}
+                alt="Maj Holmberg ohjaa luisteluharjoitusta Liiga-tuomarille"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="intro-polaroid intro-polaroid-second">
+              <img
+                src={`${base}/assets/photos/majholmberg_valmentaa_liigatuomareita2.webp`}
+                alt="Maj Holmberg jäällä luistelijan harjoituksessa"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
           </div>
         </div>
       </section>
@@ -354,13 +372,30 @@ const base = import.meta.env.BASE_URL;
     box-shadow: none;
   }
   .intro { background: var(--pale-blue); color: var(--ink); }
-  .intro-grid { display: grid; grid-template-columns: 32% 68%; }
+  .intro-grid {
+    display: grid;
+    grid-template-columns: minmax(170px, 0.8fr) minmax(0, 2fr) minmax(225px, 0.9fr);
+    align-items: center;
+    gap: 28px;
+  }
   .intro .section-kicker { color: var(--accent); }
   .intro h2 {
     max-width: 760px; margin-bottom: 28px;
     font: 500 clamp(46px, 6vw, 74px)/1 Georgia, serif; letter-spacing: -0.04em;
   }
-  .intro-grid div > p { max-width: 650px; color: var(--ink); font-size: 19px; line-height: 1.7; }
+  .intro-copy > p { max-width: 650px; color: var(--ink); font-size: 19px; line-height: 1.7; }
+  .intro-photos { position: relative; width: min(100%, 290px); min-height: 250px; justify-self: center; }
+  .intro-polaroid {
+    position: absolute;
+    width: min(210px, 100%);
+    margin: 0;
+    padding: 8px 8px 25px;
+    background: #fff;
+    box-shadow: 0 10px 24px rgba(20, 79, 126, 0.18);
+  }
+  .intro-polaroid img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+  .intro-polaroid-first { top: 8px; left: 0; z-index: 1; transform: rotate(-7deg); }
+  .intro-polaroid-second { right: 0; bottom: 8px; z-index: 2; transform: rotate(6deg); }
 
   .section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 54px; }
   .section-heading h2, .process h2 {
@@ -502,7 +537,7 @@ const base = import.meta.env.BASE_URL;
     .hero-art { display: none; }
     .ice-mark { display: none; }
     .intro h2 { font-size: 42px; }
-    .intro-grid div > p { font-size: 17px; }
+    .intro-copy > p { font-size: 17px; }
     .section-heading { display: block; }
     .section-heading h2, .process h2 { font-size: 44px; }
     .section-heading > p { margin-top: 18px; }
