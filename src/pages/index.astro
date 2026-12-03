@@ -10,7 +10,7 @@ const base = import.meta.env.BASE_URL;
     <meta name="theme-color" content="#ffffff" />
     <meta
       name="description"
-      content="Majtechnique — Maj Holmbergin henkilökohtainen taitoluistelun ja joukkuevalmennus."
+      content="Majtechnique tarjoaa Maj Holmbergin henkilökohtaista taitoluistelu- ja joukkuevalmennusta."
     />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <title>Majtechnique | Maj Holmberg</title>
@@ -44,8 +44,8 @@ const base = import.meta.env.BASE_URL;
             <p class="eyebrow"><span></span> Taitoluistelun valmennus, Majtechnique</p>
             <h1>Tarkka tekniikka.<br /><em>Vahva tyyli.</em></h1>
             <p class="hero-lead">
-              Henkilökohtaista ohjausta luistelijan tavoitteisiin — tekniikasta
-              tekemisen varmuuteen.
+              Henkilökohtaista ohjausta luistelijan tavoitteisiin ja tekniikan
+              kehittämiseen, jotta tekeminen tuntuu varmemmalta.
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="#yhteys">Aloita keskustelu <span aria-hidden="true">↗</span></a>
@@ -57,7 +57,6 @@ const base = import.meta.env.BASE_URL;
             <img class="skater" src={`${base}/assets/maj-holmberg.jpeg`} alt="Maj Holmberg" />
           </div>
         </div>
-        <div class="hero-index" aria-hidden="true">01</div>
       </section>
 
       <section class="intro section">
@@ -324,11 +323,6 @@ const base = import.meta.env.BASE_URL;
     background: #ffffff;
     box-shadow: none;
   }
-  .hero-index {
-    position: absolute; right: 22px; bottom: 18px;
-    color: rgba(20,79,126,.12); font: 500 72px Georgia, serif;
-  }
-
   .intro { background: var(--pale-blue); color: var(--ink); }
   .intro-grid { display: grid; grid-template-columns: 32% 68%; }
   .intro .section-kicker { color: var(--accent); }
@@ -477,7 +471,6 @@ const base = import.meta.env.BASE_URL;
     .text-link { display: none; }
     .hero-art { display: none; }
     .ice-mark { display: none; }
-    .hero-index { display: none; }
     .intro h2 { font-size: 42px; }
     .intro-grid div > p { font-size: 17px; }
     .section-heading { display: block; }
