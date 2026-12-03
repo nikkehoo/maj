@@ -187,12 +187,18 @@ const base = import.meta.env.BASE_URL;
               Yhteydessä sovitaan sisältö, harjoitusrytmi ja sopiva tapa aloittaa.
             </p>
             <div class="contact-actions">
-              <a class="button button-light" href="tel:+358400657989">
-                Soita +358400657989 <span aria-hidden="true">↗</span>
-              </a>
-              <a class="button button-light" href="mailto:ntlmaj@gmail.com?subject=Valmennustiedustelu">
-                Lähetä sähköpostia ntlmaj@gmail.com <span aria-hidden="true">↗</span>
-              </a>
+              <div class="contact-option">
+                <a class="button button-light" href="tel:+358400657989">
+                  Soita <span aria-hidden="true">↗</span>
+                </a>
+                <span class="contact-detail">+358400657989</span>
+              </div>
+              <div class="contact-option">
+                <a class="button button-light" href="mailto:ntlmaj@gmail.com?subject=Valmennustiedustelu">
+                  Lähetä sähköpostia <span aria-hidden="true">↗</span>
+                </a>
+                <span class="contact-detail">ntlmaj@gmail.com</span>
+              </div>
               <a class="button button-light" href="https://www.instagram.com/majtechnique/" target="_blank" rel="noopener">
                 Lähetä viesti Instagramissa <span aria-hidden="true">↗</span>
               </a>
@@ -436,6 +442,16 @@ const base = import.meta.env.BASE_URL;
   .contact-copy p { font-size: 18px; line-height: 1.65; margin-bottom: 28px; }
   .contact-actions { display: grid; gap: 10px; }
   .contact-actions .button { width: 100%; }
+  .contact-option { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 14px; }
+  .contact-option .button { min-width: 0; gap: 10px; padding-inline: 14px; }
+  .contact-detail {
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 700;
+    user-select: text;
+    -webkit-user-select: text;
+    cursor: text;
+  }
   .button-light { background: var(--white); color: var(--ink); }
   .button-light:hover { background: var(--ink); color: var(--white); }
 
