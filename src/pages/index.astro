@@ -186,19 +186,14 @@ const base = import.meta.env.BASE_URL;
               Yhteydessä sovitaan sisältö, harjoitusrytmi ja sopiva tapa aloittaa.
             </p>
             <div class="contact-actions">
-              <a class="button button-light contact-button" href="tel:+358400657989">
-                <span class="contact-label">Soita</span>
-                <span class="contact-detail">+358400657989</span>
-                <span class="contact-arrow" aria-hidden="true">↗</span>
+              <a class="button button-light" href="tel:+358400657989">
+                Soita <span aria-hidden="true">↗</span>
               </a>
-              <a class="button button-light contact-button" href="mailto:ntlmaj@gmail.com?subject=Valmennustiedustelu">
-                <span class="contact-label">Lähetä sähköpostia</span>
-                <span class="contact-detail">ntlmaj@gmail.com</span>
-                <span class="contact-arrow" aria-hidden="true">↗</span>
+              <a class="button button-light" href="mailto:ntlmaj@gmail.com?subject=Valmennustiedustelu">
+                Lähetä sähköpostia <span aria-hidden="true">↗</span>
               </a>
-              <a class="button button-light contact-button contact-button-single" href="https://www.instagram.com/majtechnique/" target="_blank" rel="noopener">
-                <span class="contact-label">Lähetä viesti Instagramissa</span>
-                <span class="contact-arrow" aria-hidden="true">↗</span>
+              <a class="button button-light" href="https://www.instagram.com/majtechnique/" target="_blank" rel="noopener">
+                Lähetä viesti Instagramissa <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
@@ -211,6 +206,10 @@ const base = import.meta.env.BASE_URL;
         <a class="brand footer-brand" href="#etusivu">
           <span class="footer-wordmark">Majtechnique</span>
         </a>
+        <div class="footer-contact">
+          <p>Puhelin: +358400657989</p>
+          <p>Sähköposti: ntlmaj@gmail.com</p>
+        </div>
         <p><a href="https://www.instagram.com/majtechnique/" target="_blank" rel="noopener">Instagram @majtechnique</a></p>
         <p>© {new Date().getFullYear()} Majtechnique</p>
       </div>
@@ -434,45 +433,23 @@ const base = import.meta.env.BASE_URL;
   .contact-copy { max-width: 430px; }
   .contact-copy p { font-size: 18px; line-height: 1.65; margin-bottom: 28px; }
   .contact-actions { display: grid; gap: 10px; }
-  .contact-actions .button { width: 100%; min-height: 72px; }
-  .contact-button {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: auto auto;
-    justify-content: initial;
-    gap: 4px 12px;
-    padding-block: 10px;
-    text-align: left;
-  }
-  .contact-label { grid-column: 1; grid-row: 1; }
-  .contact-detail {
-    grid-column: 1;
-    grid-row: 2;
-    color: var(--ink);
-    font-size: 14px;
-    font-weight: 700;
-    user-select: text;
-    -webkit-user-select: text;
-    overflow-wrap: anywhere;
-    cursor: text;
-  }
-  .contact-arrow { grid-column: 2; grid-row: 1 / span 2; }
-  .contact-button-single { grid-template-rows: 1fr; }
-  .contact-button-single .contact-label { grid-row: 1; align-self: center; }
-  .contact-button-single .contact-arrow { grid-row: 1; align-self: center; }
+  .contact-actions .button { width: 100%; min-height: 56px; }
   .button-light { background: var(--white); color: var(--ink); }
   .button-light:hover { background: var(--ink); color: var(--white); }
 
   footer { background: var(--ink); color: var(--white); }
-  .footer-grid { min-height: 130px; display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; }
+  .footer-grid { min-height: 130px; display: grid; grid-template-columns: 1fr 1.7fr 1.1fr 1.2fr; align-items: center; gap: 20px; }
   .footer-grid p { margin: 0; color: rgba(255,255,255,.72); font-size: 13px; }
-  .footer-grid p:nth-child(2) { text-align: center; }
   .footer-grid p:last-child { text-align: right; }
+  .footer-contact { display: grid; gap: 8px; }
+  .footer-contact p { color: var(--white); user-select: text; -webkit-user-select: text; }
   .footer-wordmark { font-weight: 800; letter-spacing: -0.02em; }
 
   @media (max-width: 900px) {
     .container { width: min(100% - 32px, 680px); }
     .section { padding: 80px 0; }
+    .footer-grid { grid-template-columns: 1fr 1.5fr; padding-block: 24px; }
+    .footer-grid p:last-child { text-align: left; }
     .nav { height: 76px; }
     .menu-button {
       width: 44px; height: 44px; display: grid; place-content: center; gap: 7px;
@@ -539,8 +516,6 @@ const base = import.meta.env.BASE_URL;
     .steps article span { margin-bottom: 18px; }
     .contact-grid { grid-template-columns: 1fr; gap: 32px; }
     .contact h2 { font-size: 52px; }
-    .footer-grid { min-height: 150px; grid-template-columns: 1fr auto; }
-    .footer-grid p:nth-child(2) { display: none; }
-    .footer-grid p:last-child { text-align: right; }
+    .footer-grid { min-height: 0; grid-template-columns: 1fr; gap: 14px; }
   }
 </style>
