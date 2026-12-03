@@ -10,7 +10,7 @@ const base = import.meta.env.BASE_URL;
     <meta name="theme-color" content="#f4f1e8" />
     <meta
       name="description"
-      content="Maj Holmberg — henkilökohtainen taitoluistelun valmennus luistimelle siirtymisestä huippusuorituksiin."
+      content="Maj Holmberg — henkilökohtainen taitoluistelun ja joukkuevalmennuksen osaamista."
     />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <title>Maj Holmberg | Taitoluistelun valmentaja</title>
@@ -53,24 +53,10 @@ const base = import.meta.env.BASE_URL;
             </div>
           </div>
 
-          <div class="hero-art" aria-label="Taitoluistelija abstraktissa jääkuviossa">
+          <div class="hero-art" aria-label="Maj Holmberg taitoluistelun parissa">
             <div class="orbit orbit-one"></div>
             <div class="orbit orbit-two"></div>
-            <div class="ice-mark">M<span>H</span></div>
-            <svg class="skater" viewBox="0 0 420 520" role="img" aria-label="Stylisoitu taitoluistelija">
-              <path class="blade" d="M75 478c96 19 192 18 286-14" />
-              <path class="blade-inner" d="M92 487c91 14 182 11 252-12" />
-              <circle class="head" cx="206" cy="112" r="44" />
-              <path class="hair" d="M164 102c8-43 44-65 82-42 18 11 28 31 24 50-13-21-35-32-60-31-21 1-36 9-46 23Z" />
-              <path class="body" d="M177 153c18-16 55-19 73 3l34 133-67 36-48-132Z" />
-              <path class="sleeve" d="M179 170c-18 16-40 43-64 81l29 16 75-93Z" />
-              <path class="sleeve" d="M244 169c29 17 51 38 69 66l-28 18-78-56Z" />
-              <path class="leg" d="M220 318c-5 48-7 88-6 119l-22 48 49 5 26-56-3-112Z" />
-              <path class="leg" d="M259 321c23 39 43 76 61 111l48 12-21 36-67-27-73-106Z" />
-              <path class="shoe" d="M191 482l58 3-7 20-76 1c-16-1-15-18 25-24Z" />
-              <path class="shoe" d="M347 442l31 15-18 23-74-17c-15-4-8-20 61-21Z" />
-              <path class="line" d="M208 174c-1 42 5 97 15 139" />
-            </svg>
+            <img class="skater" src={`${base}/assets/maj-holmberg.jpeg`} alt="Maj Holmberg" />
           </div>
         </div>
         <div class="hero-index" aria-hidden="true">01</div>
@@ -80,11 +66,12 @@ const base = import.meta.env.BASE_URL;
         <div class="container intro-grid">
           <p class="section-kicker">Valmennuksen ydin</p>
           <div>
-            <h2>Luistelu on yksityiskohtien koko.</h2>
+            <h2>Tekniikkaa, luottamusta ja iloa liikkumiseen.</h2>
             <p>
-              Jokainen liike alkaa ymmärryksestä. Valmennuksessa tarkastellaan
-              tekniikkaa rauhallisesti, rakennetaan vahva perusta ja löydetään
-              luistelijan oma tapa loistaa jäällä.
+              Maj Holmberg on yksinluistelun päävalmentaja ja ammatillinen valmentaja,
+              joka tekee työskentäjäyksilön ja joukkueiden kehittämisen selkeäksi
+              kokonaisuudeksi. Valmennus perustuu taitoon, kannustavaan ohjaukseen
+              ja pitkän aikavälin kehitykseen.
             </p>
           </div>
         </div>
@@ -97,31 +84,31 @@ const base = import.meta.env.BASE_URL;
               <p class="section-kicker">Valmennuspalvelut</p>
               <h2>Ohjausta oikeaan suuntaan.</h2>
             </div>
-            <p>Valinnat kasvavat luistelijan tasosta, tavoitteista ja harjoitusrytmin tarpeista.</p>
+            <p>Taitoluistelijoille, luisteluryhmille ja jääkiekkojoukkueille.</p>
           </div>
 
           <div class="service-list">
             <article class="service-card">
               <span class="service-number">01</span>
               <div>
-                <h3>Tekniikkavalmennus</h3>
-                <p>Askeleiden, asennon, reunan ja työntöjen tarkastelua sekä käytännön harjoitteita.</p>
+                <h3>Taitoluistelun valmennus</h3>
+                <p>Yksinluistelun tekniikkaa, kilparyhmiä, koreografiaa ja suorituksen kehittämistä.</p>
               </div>
               <span class="card-arrow" aria-hidden="true">↗</span>
             </article>
             <article class="service-card featured">
               <span class="service-number">02</span>
               <div>
-                <h3>Henkilökohtainen harjoittelu</h3>
-                <p>Luistelijan tavoitteisiin räätälöity suunnitelma ja yksilöllinen ohjaus jäällä.</p>
+                <h3>Jääkiekkojoukkueiden valmennus</h3>
+                <p>Taitoon, luistelutekniikkaan ja jäällä liikkumisen tehokkuuteen keskittyvää tukea.</p>
               </div>
               <span class="card-arrow" aria-hidden="true">↗</span>
             </article>
             <article class="service-card">
               <span class="service-number">03</span>
               <div>
-                <h3>Suorituksen kehittäminen</h3>
-                <p>Kokonaisuuden rakentamista: rytmi, esitystaito, varmuus ja kilpailutilanteet.</p>
+                <h3>Luistelu- ja valmennussessiot</h3>
+                <p>Räätälöityjä harjoituksia lapsille, nuorille, aikuisille ja kilpailijatavoitteita painottaville ryhmille.</p>
               </div>
               <span class="card-arrow" aria-hidden="true">↗</span>
             </article>
@@ -133,22 +120,23 @@ const base = import.meta.env.BASE_URL;
         <div class="container about-grid">
           <div class="about-visual" aria-label="Maj Holmberg">
             <div class="portrait-frame">
-              <div class="portrait-monogram">MH</div>
+              <img src={`${base}/assets/maj-holmberg.jpeg`} alt="Maj Holmberg" />
               <span class="portrait-caption">Maj Holmberg</span>
             </div>
           </div>
           <div class="about-copy">
-            <p class="section-kicker">Taitoluistelun valmentaja</p>
+            <p class="section-kicker">Valmentaja ja asiantuntija</p>
             <h2>Rauhallinen ohjaus, joka vie eteenpäin.</h2>
             <p>
-              Valmennus rakentuu luottamukselle, selkeälle palautteelle ja
-              jatkuvalle kehitykselle. Tavoitteena ei ole vain oppia uusi asia,
-              vaan ymmärtää miksi se toimii.
+              Maj toimii Nurmijärven Taitoluistelijoiden yksinluistelun päävalmentajana.
+              Hän on ohjannut harraste- ja kilparyhmiä sekä tehnyt koreografioita.
+              Yksityisessä valmennuksessa Maj käyttää samaa kokemusta myös
+              taitoluistelijoiden ja jääkiekkojoukkueiden harjoitteluun.
             </p>
             <dl class="principles">
-              <div><dt>01</dt><dd>Yksilöllinen lähestymistapa</dd></div>
-              <div><dt>02</dt><dd>Selkeä ja rakentava palaute</dd></div>
-              <div><dt>03</dt><dd>Pitkän aikavälin kehitys</dd></div>
+              <div><dt>01</dt><dd>STLL:n I-, II- ja III-tason valmentajakoulutus</dd></div>
+              <div><dt>02</dt><dd>Koreografia ja jäätanssin valmennuskoulutus</dd></div>
+              <div><dt>03</dt><dd>HIFK:n juniorityön referenssinä eri jääkiekkojoukkueiden valmennusta</dd></div>
             </dl>
           </div>
         </div>
@@ -186,10 +174,10 @@ const base = import.meta.env.BASE_URL;
           </div>
           <div class="contact-copy">
             <p>
-              Kerro luistelijan tasosta, tavoitteista ja toivotusta aikataulusta.
-              Sovitaan yhdessä sopiva tapa aloittaa.
+              Kerro luistelijan tai joukkueen lähtötasosta, tavoitteista ja aikataulusta.
+              Yhteydessä sovitaan sisältö, harjoitusrytmi ja sopiva tapa aloittaa.
             </p>
-            <a class="button button-light" href="mailto:?subject=Valmennustiedustelu">
+            <a class="button button-light" href="mailto:ntlmaj@gmail.com?subject=Valmennustiedustelu">
               Lähetä tiedustelu <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -339,19 +327,11 @@ const base = import.meta.env.BASE_URL;
   }
   .ice-mark span { color: rgba(17,44,56,.15); }
   .skater {
-    position: absolute; z-index: 3; width: 410px; height: 510px;
-    right: 5px; bottom: 0; overflow: visible;
+    position: absolute; z-index: 3; width: 360px; height: 520px;
+    right: 20px; bottom: 0; object-fit: cover;
+    object-position: center 26%; border-radius: 180px 180px 16px 16px;
+    box-shadow: 18px 22px 0 rgba(255,255,255,.18);
   }
-  .skater path, .skater circle { vector-effect: non-scaling-stroke; }
-  .blade { fill: none; stroke: var(--ink); stroke-width: 3; }
-  .blade-inner { fill: none; stroke: var(--accent); stroke-width: 1; }
-  .head { fill: #d4a78f; stroke: var(--ink); stroke-width: 3; }
-  .hair { fill: var(--ink); }
-  .body { fill: var(--white); stroke: var(--ink); stroke-width: 3; }
-  .sleeve { fill: var(--accent); stroke: var(--ink); stroke-width: 3; }
-  .leg { fill: #d2a78e; stroke: var(--ink); stroke-width: 3; }
-  .shoe { fill: var(--ink); stroke: var(--ink); stroke-width: 3; }
-  .line { fill: none; stroke: rgba(17,44,56,.18); stroke-width: 2; }
   .hero-index {
     position: absolute; right: 22px; bottom: 18px;
     color: rgba(17,44,56,.12); font: 500 72px Georgia, serif;
@@ -388,6 +368,10 @@ const base = import.meta.env.BASE_URL;
     height: 590px; width: calc(100% - 56px); position: relative;
     display: grid; place-items: center; overflow: hidden;
     background: var(--ice);
+  }
+  .portrait-frame > img {
+    width: 100%; height: 100%; object-fit: cover;
+    object-position: center 20%;
   }
   .portrait-frame::before {
     content: ""; position: absolute; width: 410px; height: 410px; border: 1px solid rgba(17,44,56,.25); border-radius: 50%;
