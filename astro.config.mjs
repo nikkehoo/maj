@@ -2,6 +2,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://nikkehoo.github.io',
-  base: '/maj',
+  site: 'https://majtechnique.com',
+  base: '/',
 });
