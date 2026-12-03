@@ -19,8 +19,7 @@ const base = import.meta.env.BASE_URL;
     <header class="nav-wrap">
       <nav class="nav container" aria-label="Päävalikko">
         <a class="brand" href="#etusivu" aria-label="Majtechnique etusivulle">
-          <span class="brand-mark" aria-hidden="true">MH</span>
-          <span>Majtechnique</span>
+          <img class="brand-logo" src={`${base}/assets/logos/majtechniqueLogo.png`} alt="Majtechnique" />
         </a>
 
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">
@@ -211,8 +210,7 @@ const base = import.meta.env.BASE_URL;
     <footer>
       <div class="container footer-grid">
         <a class="brand footer-brand" href="#etusivu">
-          <span class="brand-mark" aria-hidden="true">MH</span>
-          <span>Majtechnique</span>
+          <img class="brand-logo" src={`${base}/assets/logos/majtechniqueLogo.png`} alt="Majtechnique" />
         </a>
         <p><a href="https://www.instagram.com/majtechnique/" target="_blank" rel="noopener">Instagram @majtechnique</a></p>
         <p>© {new Date().getFullYear()} Majtechnique</p>
@@ -278,12 +276,9 @@ const base = import.meta.env.BASE_URL;
     justify-content: space-between;
     border-bottom: 1px solid rgba(20, 79, 126, 0.12);
   }
-  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -0.02em; }
-  .brand-mark {
-    width: 42px; height: 42px; display: grid; place-items: center;
-    border: 1.5px solid var(--ink); border-radius: 50%;
-    font-family: Georgia, serif; font-size: 13px; letter-spacing: -0.08em;
-  }
+  .brand { display: flex; align-items: center; }
+  .brand-logo { display: block; width: 190px; height: auto; }
+  .footer-brand .brand-logo { width: 160px; }
   .nav-links { display: flex; align-items: center; gap: 34px; font-size: 14px; font-weight: 700; }
   .nav-links a { transition: color 180ms ease; }
   .nav-links a:hover { color: var(--accent); }
@@ -460,7 +455,6 @@ const base = import.meta.env.BASE_URL;
   .footer-grid p { margin: 0; color: rgba(255,255,255,.72); font-size: 13px; }
   .footer-grid p:nth-child(2) { text-align: center; }
   .footer-grid p:last-child { text-align: right; }
-  .footer-brand .brand-mark { border-color: var(--white); }
 
   @media (max-width: 900px) {
     .container { width: min(100% - 32px, 680px); }
