@@ -120,16 +120,6 @@ const base = import.meta.env.BASE_URL;
             <div class="portrait-frame">
               <img src={`${base}/assets/maj-holmberg.jpeg`} alt="Maj Holmberg" />
               <span class="portrait-caption">Maj Holmberg</span>
-              <a
-                class="instagram-card"
-                href="https://www.instagram.com/majtechnique/"
-                target="_blank"
-                rel="noopener"
-                aria-label="Majtechnique Instagramissa"
-              >
-                <img src={`${base}/assets/majtechnique-profile.jpg`} alt="" />
-                <span>@majtechnique ↗</span>
-              </a>
             </div>
           </div>
           <div class="about-copy">
@@ -144,7 +134,7 @@ const base = import.meta.env.BASE_URL;
             <dl class="principles">
               <div><dt>01</dt><dd>STLL:n I-, II- ja III-tason valmentajakoulutus</dd></div>
               <div><dt>02</dt><dd>Koreografia ja jäätanssin valmennuskoulutus</dd></div>
-              <div><dt>03</dt><dd>HIFK:n juniorityön referenssinä eri jääkiekkojoukkueiden valmennusta</dd></div>
+              <div><dt>03</dt><dd>Teränkäyttökoulutusta jääkiekkojoukkueille</dd></div>
             </dl>
           </div>
         </div>
@@ -384,20 +374,8 @@ const base = import.meta.env.BASE_URL;
   .portrait-monogram { position: relative; z-index: 2; font: italic 140px Georgia, serif; color: rgba(20,79,126,.12); }
   .portrait-caption {
     position: absolute; z-index: 3; left: 28px; bottom: 24px;
-    padding: 10px 14px; background: var(--ink); color: var(--white);
+    padding: 10px 14px; background: var(--pink); color: var(--white);
     font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em;
-  }
-  .instagram-card {
-    position: absolute; z-index: 4; right: 20px; top: 20px;
-    width: 118px; padding: 7px; background: var(--white);
-    box-shadow: 0 12px 30px rgba(20,79,126,.16);
-  }
-  .instagram-card img {
-    width: 104px; height: 104px; display: block; object-fit: cover;
-  }
-  .instagram-card span {
-    display: block; padding: 7px 2px 2px;
-    color: var(--ink); font-size: 11px; font-weight: 800;
   }
   .about-copy { padding-left: 54px; }
   .about-copy h2 { margin: 14px 0 28px; font: 500 clamp(44px, 5vw, 66px)/1 Georgia, serif; letter-spacing: -0.045em; }
@@ -415,7 +393,8 @@ const base = import.meta.env.BASE_URL;
   .steps article:last-child { border-right: 0; }
   .steps article span {
     width: 46px; height: 46px; display: grid; place-items: center;
-    border: 1px solid var(--ink); border-radius: 50%; margin-bottom: 30px;
+    border: 1px solid var(--pink); border-radius: 50%; margin-bottom: 30px;
+    color: var(--pink);
     font: 500 16px Georgia, serif;
   }
   .steps h3 { font: 500 28px Georgia, serif; margin-bottom: 12px; }
@@ -513,8 +492,6 @@ const base = import.meta.env.BASE_URL;
     .about-copy { padding: 0 0 48px; }
     .about-copy h2 { font-size: 44px; }
     .portrait-frame { height: 430px; }
-    .instagram-card { right: 14px; top: 14px; width: 98px; }
-    .instagram-card img { width: 84px; height: 84px; }
     .steps { grid-template-columns: 1fr; }
     .steps article, .steps article + article { padding: 28px 0; border-right: 0; border-bottom: 1px solid var(--line); }
     .steps article:last-child { border-bottom: 0; }
